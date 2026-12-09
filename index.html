@@ -6,11 +6,12 @@
   <title>ChainMarket — Crypto prices, market news and analysis</title>
   <meta name="description" content="Live crypto prices, market overview, top movers and blockchain analysis from ChainMarket.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script>(function(){var t;try{t=localStorage.getItem('cm-theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)})();</script>
   <link rel="stylesheet" href="assets/css/site.css">
 
-  <!-- CoAd publisher tag: replace every placeholder before deploying. -->
-  <script async src='https://dev-cdn.coad.be3pi.com/js/cox-site.js' co-pub='PUB0F42D5FE1' co-st='SIT06EF5D9CD' crossorigin='anonymous'></script>
-  <script async src='https://dev-cdn.coad.be3pi.com/js/cox-display.js' co-pub='PUB0F42D5FE1' co-st='SIT06EF5D9CD' crossorigin='anonymous'></script>
+  <!-- CoAd publisher tag -->
+  <script async src='https://dev-cdn.coad.be3pi.com/js/cox-site.js' co-pub='PUB0AB0F4B5C' co-st='SIT0D187703D' crossorigin='anonymous'></script>
+  <script async src='https://dev-cdn.coad.be3pi.com/js/cox-display.js' co-pub='PUB0AB0F4B5C' co-st='SIT0D187703D' crossorigin='anonymous'></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,29 +19,39 @@
   <header>
     <div class="topbar">
       <div class="container topbar__inner">
-        <span class="topbar__status"><span class="status-dot" aria-hidden="true"></span> Markets open</span>
-        <div class="topbar__right">
-          <span>Global market cap <strong class="mono">$2.41T</strong></span>
-          <span>24h volume <strong class="mono">$98.4B</strong></span>
-          <span>Updated 18:42 UTC</span>
-        </div>
+        <span>Coins: <strong>14,208</strong></span>
+        <span>Exchanges: <strong>1,102</strong></span>
+        <span>Market cap: <strong>$2.41T</strong> <em class="is-up">▲ 1.82%</em></span>
+        <span>24h vol: <strong>$98.4B</strong></span>
+        <span>Dominance: <strong>BTC 52.4% ETH 16.4%</strong></span>
+        <span>Fear &amp; Greed: <strong>71 Greed</strong></span>
       </div>
     </div>
 
     <div class="container masthead">
-      
       <a class="brand" href="index.html" aria-label="ChainMarket — home">
         <span class="brand__mark" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12v9M12 12l8-4.5M12 12 4 7.5"/></svg>
         </span>
         <span class="brand__name">Chain<span>Market</span></span>
       </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <div class="site-nav__inner">
+        <a class="is-active" href="index.html" aria-current="page">Home</a>
+        <a href="index.html">Market Overview</a>
+        <a href="coin.html" data-link-disabled>Stocks &amp; Investment</a>
+        <a href="crypto.html">Cryptocurrency</a>
+        <a href="coin.html" data-link-disabled>Blockchain</a>
+        <a href="index.html#news" data-link-disabled>News</a>
+      </div>
+    </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false"><svg class="theme-toggle__moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.500Z"/></svg><svg class="theme-toggle__sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
       <div class="masthead__tools">
         <button class="icon-btn" type="button" aria-label="Search ChainMarket">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
         <a class="btn btn--ghost" href="coin.html">Sign in</a>
-        <a class="btn btn--gold" href="crypto.html">Get started</a>
+        <a class="btn btn--blue" href="crypto.html">Sign up</a>
       </div>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
         <span class="menu-toggle__bars" aria-hidden="true"></span>
@@ -48,68 +59,206 @@
       </button>
     </div>
 
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <div class="container site-nav__inner">
-        <a class="is-active" href="index.html" aria-current="page">Home</a>
-        <a href="index.html" data-link-disabled>Market Overview</a>
-        <a href="coin.html">Stocks &amp; Investment</a>
-        <a href="crypto.html">Cryptocurrency</a>
-        <a href="coin.html" data-link-disabled>Blockchain</a>
-        <a href="index.html#news" data-link-disabled>News</a>
-      </div>
-    </nav>
+
   </header>
 
-  <div class="ticker" aria-label="Crypto price ticker">
-    <div class="container ticker__inner">
-      <span class="ticker__label">Markets</span>
-      <div class="ticker__viewport">
-        <div class="ticker__track" data-ticker-track>
-          <a class="ticker__item" href="coin.html" data-link-enabled><em>BTC</em><span class="ticker__price">$67,482.10</span><span class="ticker__change is-up">+2.41%</span></a>
-          <a class="ticker__item" href="coin.html"><em>ETH</em><span class="ticker__price">$3,284.55</span><span class="ticker__change is-up">+1.12%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>SOL</em><span class="ticker__price">$172.44</span><span class="ticker__change is-down">−0.84%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>BNB</em><span class="ticker__price">$598.20</span><span class="ticker__change is-up">+0.62%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>XRP</em><span class="ticker__price">$0.6421</span><span class="ticker__change is-down">−1.03%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>ADA</em><span class="ticker__price">$0.4892</span><span class="ticker__change is-up">+0.37%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>AVAX</em><span class="ticker__price">$41.88</span><span class="ticker__change is-up">+2.02%</span></a>
-          <a class="ticker__item" href="crypto.html"><em>DOGE</em><span class="ticker__price">$0.1584</span><span class="ticker__change is-down">−0.45%</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
+
 
   <main id="main">
     <div class="container">
-      <ins class="cox-ad-unit" data-cox-unit="APG09CA9A709" style="display:block;width:100%"></ins>
       <div class="page-head">
-        <span class="kicker">Global markets</span>
-        <h1>Everything moving, in one place</h1>
-        <p>Crypto, equities and the infrastructure behind them. Prices are simulated for this demo.</p>
+        <h1>Today's cryptocurrency prices</h1>
+        <p>The global crypto market cap is $2.41T, up 1.82% over the last 24 hours. Prices are simulated for this demo.</p>
       </div>
-      
-      <section class="overview" aria-label="Market overview">
-        <div class="stat-card">
-          <div class="stat-card__label">Total market cap</div>
-          <div class="stat-card__value">$2.41T</div>
-          <div class="stat-card__change is-up">▲ 1.82% today</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-card__label">24h volume</div>
-          <div class="stat-card__value">$98.4B</div>
-          <div class="stat-card__change is-up">▲ 6.20% vs yesterday</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-card__label">BTC dominance</div>
-          <div class="stat-card__value">52.4%</div>
-          <div class="stat-card__change is-down">▼ 0.31% this week</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-card__label">Fear &amp; Greed</div>
-          <div class="stat-card__value">71</div>
-          <div class="stat-card__change is-up">Greed</div>
-        </div>
+      <section class="highlights" aria-label="Market highlights">
+        <div class="highlight"><h2>Market cap</h2><strong>$2,412,806,114,220</strong><span class="is-up">▲ 1.82%</span><h2>24h trading volume</h2><strong>$98,417,552,903</strong><span class="is-up">▲ 6.20%</span></div>
+        <div class="highlight"><h2>Trending</h2><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--btc" aria-hidden="true">BTC</span><span>Bitcoin</span><span class="num">$67,482</span><span class="num is-up">+2.41%</span></a><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--sol" aria-hidden="true">SOL</span><span>Solana</span><span class="num">$172.44</span><span class="num is-down">−0.84%</span></a><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--link" aria-hidden="true">LINK</span><span>Chainlink</span><span class="num">$18.42</span><span class="num is-up">+1.84%</span></a></div>
+        <div class="highlight"><h2>Top gainers</h2><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--inj" aria-hidden="true">INJ</span><span>Injective</span><span class="num">$28.14</span><span class="num is-up">+14.20%</span></a><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--apt" aria-hidden="true">APT</span><span>Aptos</span><span class="num">$12.86</span><span class="num is-up">+11.80%</span></a><a class="mini" href="crypto.html"><span class="coin__icon coin__icon--arb" aria-hidden="true">ARB</span><span>Arbitrum</span><span class="num">$1.42</span><span class="num is-up">+9.40%</span></a></div>
       </section>
-
+      <div class="ad-wrap ad-wrap--center ad-wrap--band">
+        <span class="ad-label">Advertisement</span>
+        <ins class="cox-ad-unit" data-cox-unit="APG0313D2B4F" style="display:block;width:100%"></ins>
+        <ins class="cox-ad-unit" data-cox-unit="APG0423375FE" style="display:block;width:100%"></ins>
+      </div>
+      <div class="table-scroll"><table>
+            <caption class="visually-hidden">Ten largest cryptocurrencies: price, change, seven-day trend, market cap and volume</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Asset</th>
+                <th scope="col" class="num">Price</th>
+                <th scope="col" class="num hide-sm">1h</th>
+<th scope="col" class="num">24h</th>
+<th scope="col" class="num hide-sm">7d</th>
+                <th scope="col" class="hide-sm">Last 7 days</th>
+                <th scope="col" class="num hide-sm">Market cap</th>
+                <th scope="col" class="num hide-sm">Volume</th>
+              </tr>
+            </thead>
+            <tbody>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">1</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--btc" aria-hidden="true">BTC</span>
+                      <span><span class="coin__name">Bitcoin</span><span class="coin__symbol">BTC</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$67,482.10</td>
+                  <td class="num is-down hide-sm">−0.26%</td>
+<td class="num is-up">+2.41%</td>
+<td class="num is-up hide-sm">+5.55%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,26.0 4.9,23.2 8.8,23.6 12.7,21.1 16.7,18.4 20.6,18.9 24.5,18.9 28.4,18.6 32.3,16.3 36.2,13.4 40.1,10.9 44.0,10.0 48.0,7.4 51.9,7.1 55.8,7.8 59.7,8.8 63.6,7.5 67.5,7.6 71.4,6.3 75.3,6.2 79.3,5.0 83.2,3.0 87.1,3.6 91.0,3.4" fill="none" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$1.33T</td>
+                  <td class="num hide-sm">$38.2B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">2</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--eth" aria-hidden="true">ETH</span>
+                      <span><span class="coin__name">Ethereum</span><span class="coin__symbol">ETH</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$3,284.55</td>
+                  <td class="num is-up hide-sm">+0.30%</td>
+<td class="num is-up">+1.12%</td>
+<td class="num is-up hide-sm">+0.55%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,25.5 4.9,26.0 8.8,24.5 12.7,23.8 16.7,21.6 20.6,22.3 24.5,20.5 28.4,18.6 32.3,18.2 36.2,16.7 40.1,14.4 44.0,12.7 48.0,12.2 51.9,11.0 55.8,11.3 59.7,10.5 63.6,10.8 67.5,10.3 71.4,8.3 75.3,6.7 79.3,4.5 83.2,5.2 87.1,3.0 91.0,3.6" fill="none" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$394.8B</td>
+                  <td class="num hide-sm">$18.4B</td>
+                </tr>
+<tr data-coin-cat="stable">
+                  <td class="rank-num">3</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--usdt" aria-hidden="true">USDT</span>
+                      <span><span class="coin__name">Tether</span><span class="coin__symbol">USDT</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$1.00</td>
+                  <td class="num is-up hide-sm">+0.00%</td>
+<td class="num is-up">+0.01%</td>
+<td class="num is-down hide-sm">−0.02%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,26.0 4.9,23.1 8.8,22.2 12.7,17.7 16.7,21.5 20.6,17.1 24.5,14.0 28.4,13.4 32.3,11.6 36.2,8.7 40.1,11.2 44.0,12.1 48.0,10.4 51.9,10.5 55.8,8.0 59.7,7.9 63.6,4.6 67.5,7.1 71.4,10.3 75.3,12.3 79.3,8.9 83.2,4.7 87.1,3.0 91.0,6.1" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$112.4B</td>
+                  <td class="num hide-sm">$52.1B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">4</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--bnb" aria-hidden="true">BNB</span>
+                      <span><span class="coin__name">BNB</span><span class="coin__symbol">BNB</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$598.20</td>
+                  <td class="num is-up hide-sm">+0.79%</td>
+<td class="num is-up">+0.62%</td>
+<td class="num is-down hide-sm">−1.98%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,23.1 4.9,23.9 8.8,25.2 12.7,26.0 16.7,22.7 20.6,18.7 24.5,19.6 28.4,15.9 32.3,12.5 36.2,12.0 40.1,12.8 44.0,13.7 48.0,14.6 51.9,15.0 55.8,13.1 59.7,14.3 63.6,10.8 67.5,10.7 71.4,10.7 75.3,8.1 79.3,9.3 83.2,7.2 87.1,3.0 91.0,4.3" fill="none" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$88.6B</td>
+                  <td class="num hide-sm">$1.9B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">5</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--sol" aria-hidden="true">SOL</span>
+                      <span><span class="coin__name">Solana</span><span class="coin__symbol">SOL</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$172.44</td>
+                  <td class="num is-up hide-sm">+0.66%</td>
+<td class="num is-down">−0.84%</td>
+<td class="num is-up hide-sm">+3.32%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,3.7 4.9,3.0 8.8,4.3 12.7,3.6 16.7,7.9 20.6,8.4 24.5,7.8 28.4,6.8 32.3,9.5 36.2,9.9 40.1,11.7 44.0,15.5 48.0,14.8 51.9,15.7 55.8,16.9 59.7,19.8 63.6,20.4 67.5,22.9 71.4,26.0 75.3,24.5 79.3,23.3 83.2,24.5 87.1,23.6 91.0,22.4" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$79.8B</td>
+                  <td class="num hide-sm">$4.8B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">6</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--xrp" aria-hidden="true">XRP</span>
+                      <span><span class="coin__name">XRP</span><span class="coin__symbol">XRP</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$0.6421</td>
+                  <td class="num is-up hide-sm">+0.17%</td>
+<td class="num is-down">−1.03%</td>
+<td class="num is-down hide-sm">−0.37%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,3.0 4.9,5.7 8.8,5.8 12.7,7.0 16.7,9.3 20.6,11.1 24.5,11.3 28.4,11.8 32.3,12.4 36.2,15.3 40.1,15.3 44.0,17.7 48.0,20.1 51.9,19.8 55.8,21.4 59.7,22.6 63.6,22.1 67.5,24.0 71.4,24.8 75.3,23.9 79.3,23.2 83.2,25.9 87.1,26.0 91.0,25.7" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$35.7B</td>
+                  <td class="num hide-sm">$2.3B</td>
+                </tr>
+<tr data-coin-cat="stable">
+                  <td class="rank-num">7</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon" aria-hidden="true">USDC</span>
+                      <span><span class="coin__name">USD Coin</span><span class="coin__symbol">USDC</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$0.9998</td>
+                  <td class="num is-down hide-sm">−0.00%</td>
+<td class="num is-down">−0.02%</td>
+<td class="num is-up hide-sm">+0.01%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,9.3 4.9,15.3 8.8,14.8 12.7,10.0 16.7,11.5 20.6,13.0 24.5,10.4 28.4,8.7 32.3,10.7 36.2,9.5 40.1,8.2 44.0,8.4 48.0,3.0 51.9,7.4 55.8,12.0 59.7,17.5 63.6,12.0 67.5,15.0 71.4,21.1 75.3,17.5 79.3,21.2 83.2,26.0 87.1,23.6 91.0,25.5" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$33.1B</td>
+                  <td class="num hide-sm">$9.4B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">8</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--ada" aria-hidden="true">ADA</span>
+                      <span><span class="coin__name">Cardano</span><span class="coin__symbol">ADA</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$0.4892</td>
+                  <td class="num is-down hide-sm">−0.32%</td>
+<td class="num is-up">+0.37%</td>
+<td class="num is-down hide-sm">−1.34%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,26.0 4.9,24.9 8.8,25.7 12.7,25.0 16.7,22.5 20.6,22.2 24.5,20.7 28.4,20.1 32.3,17.9 36.2,17.2 40.1,16.7 44.0,14.8 48.0,12.6 51.9,11.2 55.8,10.4 59.7,7.5 63.6,7.8 67.5,7.6 71.4,7.5 75.3,7.5 79.3,5.1 83.2,4.0 87.1,4.1 91.0,3.0" fill="none" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$17.4B</td>
+                  <td class="num hide-sm">$1.1B</td>
+                </tr>
+<tr data-coin-cat="meme">
+                  <td class="rank-num">9</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--doge" aria-hidden="true">DOGE</span>
+                      <span><span class="coin__name">Dogecoin</span><span class="coin__symbol">DOGE</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$0.1584</td>
+                  <td class="num is-up hide-sm">+0.43%</td>
+<td class="num is-down">−0.45%</td>
+<td class="num is-up hide-sm">+6.26%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,3.0 4.9,4.3 8.8,4.1 12.7,6.4 16.7,7.4 20.6,7.6 24.5,8.0 28.4,8.2 32.3,8.8 36.2,11.5 40.1,13.9 44.0,15.6 48.0,15.4 51.9,16.7 55.8,16.8 59.7,19.1 63.6,21.1 67.5,21.3 71.4,21.2 75.3,20.4 79.3,22.3 83.2,24.5 87.1,23.9 91.0,26.0" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$22.8B</td>
+                  <td class="num hide-sm">$2.9B</td>
+                </tr>
+<tr data-coin-cat="layer1">
+                  <td class="rank-num">10</td>
+                  <td>
+                    <span class="coin">
+                      <span class="coin__icon coin__icon--avax" aria-hidden="true">AVAX</span>
+                      <span><span class="coin__name">Avalanche</span><span class="coin__symbol">AVAX</span></span>
+                    </span>
+                  </td>
+                  <td class="num" data-cell="price">$41.88</td>
+                  <td class="num is-down hide-sm">−0.29%</td>
+<td class="num is-up">+2.02%</td>
+<td class="num is-up hide-sm">+3.14%</td>
+                  <td class="hide-sm"><svg class="spark" viewBox="0 0 92 28" aria-hidden="true"><polyline points="1.0,25.0 4.9,25.5 8.8,26.0 12.7,24.4 16.7,23.4 20.6,23.3 24.5,21.7 28.4,19.9 32.3,20.5 36.2,20.2 40.1,18.1 44.0,17.6 48.0,17.3 51.9,17.7 55.8,15.9 59.7,14.8 63.6,13.0 67.5,11.6 71.4,9.8 75.3,9.6 79.3,8.3 83.2,6.7 87.1,5.0 91.0,3.0" fill="none" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round"/></svg></td>
+                  <td class="num hide-sm">$16.2B</td>
+                  <td class="num hide-sm">$0.9B</td>
+                </tr>
+</tbody>
+</table></div>
+      <p class="table-more"><a href="crypto.html">View all 20 coins</a></p>
       <section class="terminal-grid" aria-label="Bitcoin chart and top movers">
         <div class="chart-panel">
           <div class="chart-panel__head">
@@ -122,8 +271,8 @@
           <svg class="mini-chart" viewBox="0 0 800 220" role="img" aria-label="Bitcoin 24 hour price chart trending up">
             <defs>
               <linearGradient id="mini-fill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
-                <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#3861FB" stop-opacity="0.24"/>
+                <stop offset="100%" stop-color="#3861FB" stop-opacity="0"/>
               </linearGradient>
             </defs>
             <g class="mini-grid">
@@ -140,9 +289,7 @@
             <span>24h high <span class="mono">$68,104</span></span>
             <span>Volume <span class="mono">$38.2B</span></span>
           </div>
-          
         </div>
-
         <aside class="movers-panel" aria-labelledby="movers-title">
           <div class="panel__head">
             <h2 id="movers-title">Top movers</h2>
@@ -190,95 +337,24 @@
           </a>
         </aside>
       </section>
-
-      <!-- Standard Display · Multiple size: CT-SQ 300×300 / CT-SSQ 200×200 -->
-      <div class="ad-wrap ad-wrap--center" style="max-width:320px;">
-        <span class="ad-label">Advertisement</span>
-        <ins class="cox-ad-unit" data-cox-unit="__UNIT_MARKET_HOME_FEED__" style="display:block;width:100%"></ins>
-      </div>
-      
-      <section class="terminal-grid terminal-grid--table" aria-label="Market table and latest headlines">
-  
-        <div class="panel">
-          <div class="panel__head">
-            <h2>Market table</h2>
-            <a href="crypto.html">All 20 assets</a>
+      <section class="section" aria-labelledby="analysis-title">
+        <div class="section-head"><h2 id="analysis-title">Latest news</h2><a href="coin.html">All news</a></div>
+        <div class="news">
+          <article class="news__lead"><img src="assets/img/market-btc-graph.jpg" alt="A bitcoin in front of a rising chart" loading="lazy"><span class="story__tag">Research</span><h3><a href="coin.html" data-link-enabled>The quiet institutional bid behind this cycle's rally</a></h3><p>Spot ETF flows, corporate treasuries and a thinner order book: three charts that explain why $67,000 has held.</p><p class="meta">Lena Ortiz · 2 hours ago</p></article>
+          <div>
+            <article class="story"><img src="assets/img/market-eth.jpg" alt="Ether coin" loading="lazy"><div><span class="story__tag">Ethereum</span><h3><a href="coin.html">Next upgrade targets cheaper rollups, developers say</a></h3><p class="meta">Tom Reyes · 3 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-data-center.jpg" alt="Server racks" loading="lazy"><div><span class="story__tag">Mining</span><h3><a href="coin.html">Miners lease capacity to AI firms as margins tighten</a></h3><p class="meta">Priya Nair · 4 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-city-night.jpg" alt="City towers at night" loading="lazy"><div><span class="story__tag">Policy</span><h3><a href="coin.html">Regulators publish long-awaited stablecoin rules</a></h3><p class="meta">Marc Dubois · 6 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-coins.jpg" alt="Stack of coins" loading="lazy"><div><span class="story__tag">Markets</span><h3><a href="coin.html">Solana pulls back after a six-day run</a></h3><p class="meta">Lena Ortiz · 7 hours ago</p></div></article>
           </div>
-          <div class="table-scroll">
-            <table>
-              <caption class="visually-hidden">Five largest cryptocurrencies by market cap</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Asset</th>
-                  <th scope="col" class="num">Price</th>
-                  <th scope="col" class="num">24h</th>
-                  <th scope="col" class="num hide-sm">Volume</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--btc" aria-hidden="true">BTC</span><span><span class="coin__name">Bitcoin</span><span class="coin__symbol">BTC</span></span></span></td>
-                  <td class="num">$67,482.10</td><td class="num is-up">+2.41%</td><td class="num hide-sm">$38.2B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--eth" aria-hidden="true">ETH</span><span><span class="coin__name">Ethereum</span><span class="coin__symbol">ETH</span></span></span></td>
-                  <td class="num">$3,284.55</td><td class="num is-up">+1.12%</td><td class="num hide-sm">$18.4B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--sol" aria-hidden="true">SOL</span><span><span class="coin__name">Solana</span><span class="coin__symbol">SOL</span></span></span></td>
-                  <td class="num">$172.44</td><td class="num is-down">−0.84%</td><td class="num hide-sm">$4.8B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--bnb" aria-hidden="true">BNB</span><span><span class="coin__name">BNB</span><span class="coin__symbol">BNB</span></span></span></td>
-                  <td class="num">$598.20</td><td class="num is-up">+0.62%</td><td class="num hide-sm">$1.9B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--xrp" aria-hidden="true">XRP</span><span><span class="coin__name">XRP</span><span class="coin__symbol">XRP</span></span></span></td>
-                  <td class="num">$0.6421</td><td class="num is-down">−1.03%</td><td class="num hide-sm">$2.3B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--link" aria-hidden="true">LINK</span><span><span class="coin__name">Chainlink</span><span class="coin__symbol">LINK</span></span></span></td>
-                  <td class="num">$18.42</td><td class="num is-up">+1.84%</td><td class="num hide-sm">$0.8B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--dot" aria-hidden="true">DOT</span><span><span class="coin__name">Polkadot</span><span class="coin__symbol">DOT</span></span></span></td>
-                  <td class="num">$7.21</td><td class="num is-down">−0.62%</td><td class="num hide-sm">$0.4B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--matic" aria-hidden="true">MATIC</span><span><span class="coin__name">Polygon</span><span class="coin__symbol">MATIC</span></span></span></td>
-                  <td class="num">$0.7284</td><td class="num is-up">+1.21%</td><td class="num hide-sm">$0.5B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--ltc" aria-hidden="true">LTC</span><span><span class="coin__name">Litecoin</span><span class="coin__symbol">LTC</span></span></span></td>
-                  <td class="num">$84.20</td><td class="num is-down">−4.90%</td><td class="num hide-sm">$0.6B</td>
-                </tr>
-                <tr>
-                  <td><span class="coin"><span class="coin__icon coin__icon--uni" aria-hidden="true">UNI</span><span><span class="coin__name">Uniswap</span><span class="coin__symbol">UNI</span></span></span></td>
-                  <td class="num">$9.84</td><td class="num is-up">+3.12%</td><td class="num hide-sm">$0.3B</td>
-                </tr>
-              </tbody>
-            </table>
+          <div>
+            <article class="story"><img src="assets/img/market-trading-desk.jpg" alt="Trading screens" loading="lazy"><div><span class="story__tag">Derivatives</span><h3><a href="coin.html">Open interest falls 18% from September peak</a></h3><p class="meta">Tom Reyes · 8 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-blockchain.jpg" alt="Network illustration" loading="lazy"><div><span class="story__tag">Blockchain</span><h3><a href="coin.html">Bank consortium tests tokenised deposits</a></h3><p class="meta">Priya Nair · 10 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-laptop-btc.jpg" alt="Laptop with bitcoin" loading="lazy"><div><span class="story__tag">Exchanges</span><h3><a href="coin.html">Exchange balances drop to a six-year low</a></h3><p class="meta">Marc Dubois · 12 hours ago</p></div></article>
+            <article class="story"><img src="assets/img/market-skyline-night.jpg" alt="Financial district" loading="lazy"><div><span class="story__tag">Equities</span><h3><a href="coin.html">Chip stocks lead as indices close higher</a></h3><p class="meta">Lena Ortiz · 14 hours ago</p></div></article>
           </div>
         </div>
-
-        <aside class="headlines-panel" aria-labelledby="latest-title">
-          
-          <div class="panel__head">
-            <h2 id="latest-title">Latest</h2>
-            <a href="coin.html">More</a>
-          </div>
-          <a class="headline" href="coin.html"><time>24 min ago</time><span>Bitcoin holds above $67K as ETF inflows return</span></a>
-          <a class="headline" href="coin.html"><time>1 hr ago</time><span>Ethereum's next upgrade targets cheaper rollups</span></a>
-          <a class="headline" href="coin.html"><time>2 hrs ago</time><span>Miners turn to AI data centres as margins tighten</span></a>
-          <a class="headline" href="coin.html"><time>3 hrs ago</time><span>Regulators publish long-awaited stablecoin rules</span></a>
-          <a class="headline" href="coin.html"><time>4 hrs ago</time><span>The quiet institutional bid behind this cycle's rally</span></a>
-          <br></br>
-  
-          <ins class="cox-ad-unit" data-cox-unit="APG0AA2D18B7" style="display:block;width:100%;margin-top:40px"></ins>
-        </aside>
-        
       </section>
-
       <section class="terminal-grid terminal-grid--table" aria-label="Sector performance and trending assets">
         <div class="panel">
           <div class="panel__head">
@@ -304,28 +380,10 @@
           <a class="headline" href="crypto.html"><time>#5 · 430K views</time><span>Uniswap</span></a>
         </aside>
       </section>
-
-      <section class="section" aria-labelledby="analysis-title">
-        <div class="section-head">
-          <h2 id="analysis-title">Featured analysis</h2>
-          <a href="coin.html">Read the series</a>
-        </div>
-        <article class="card">
-          <div class="grid grid--2" style="gap:0;align-items:stretch;">
-            <div class="card__media" style="aspect-ratio:auto;min-height:240px;">
-              <img src="assets/img/market-laptop-btc.jpg" alt="A bitcoin in front of a trading chart on a laptop" width="1600" height="900" loading="lazy" style="height:100%;">
-            </div>
-            <div class="card__body" style="padding:24px;">
-              <span class="kicker">Research</span>
-              <h3 class="card__title" style="font-size:26px;margin-top:8px;"><a href="coin.html">The quiet institutional bid behind this cycle's rally</a></h3>
-              <p class="card__excerpt">Spot ETF flows, corporate treasuries and a thinner order book: three charts that explain why $67,000 has held.</p>
-              <p class="meta"><span>By Lena Ortiz</span><span class="meta__dot">8 min read</span></p>
-              <ins class="cox-ad-unit" data-cox-unit="APG024958C9B" style="display:block;width:100%"></ins>
-            </div>
-          </div>
-        </article>
-      </section>
-
+      <div class="ad-wrap ad-wrap--center">
+        <span class="ad-label">Advertisement</span>
+        <ins class="cox-ad-unit" data-cox-unit="APG0CE290DAD" style="display:block;width:100%"></ins>
+      </div>
       <section class="section" aria-labelledby="insights-title">
         <div class="section-head">
           <h2 id="insights-title">Insights</h2>
@@ -352,9 +410,48 @@
           </a>
         </div>
       </section>
-      
+      <section class="section" aria-labelledby="indices-title">
+        <div class="section-head"><h2 id="indices-title">Stocks and commodities</h2></div>
+        <div class="table-scroll"><table class="more-table"><thead><tr><th scope="col">Index</th><th scope="col">Last</th><th scope="col">Change</th><th scope="col">24h %</th><th scope="col">Year to date</th></tr></thead><tbody><tr><td>S&amp;P 500</td><td>6,214.08</td><td class="is-up">+28.44</td><td class="is-up">+0.46%</td><td class="is-up">+14.2%</td></tr><tr><td>Nasdaq 100</td><td>22,907.51</td><td class="is-up">+171.02</td><td class="is-up">+0.75%</td><td class="is-up">+18.9%</td></tr><tr><td>Dow Jones</td><td>45,118.30</td><td class="is-down">−61.25</td><td class="is-down">−0.14%</td><td class="is-up">+8.1%</td></tr><tr><td>FTSE 100</td><td>8,642.77</td><td class="is-up">+19.60</td><td class="is-up">+0.23%</td><td class="is-up">+6.4%</td></tr><tr><td>Nikkei 225</td><td>41,305.12</td><td class="is-down">−212.88</td><td class="is-down">−0.51%</td><td class="is-up">+11.7%</td></tr><tr><td>Gold (oz)</td><td>$3,402.10</td><td class="is-up">+12.30</td><td class="is-up">+0.36%</td><td class="is-up">+21.5%</td></tr><tr><td>Brent crude</td><td>$71.44</td><td class="is-down">−0.82</td><td class="is-down">−1.13%</td><td class="is-down">−4.8%</td></tr></tbody></table></div>
+      </section>
+      <div class="ad-wrap ad-wrap--center ad-wrap--band">
+        <span class="ad-label">Advertisement</span>
+        <ins class="cox-ad-unit" data-cox-unit="APG063409166" style="display:block;width:100%"></ins>
+      </div>
+      <section class="section" aria-labelledby="exchanges-title">
+        <div class="section-head"><h2 id="exchanges-title">Top exchanges</h2></div>
+        <div class="table-scroll"><table class="more-table"><thead><tr><th scope="col">Exchange</th><th scope="col">24h volume</th><th scope="col">Change</th><th scope="col">Markets</th><th scope="col">Trust score</th></tr></thead><tbody><tr><td>Northgate</td><td>$18.2B</td><td class="is-up">+4.10%</td><td>612</td><td>9.6</td></tr><tr><td>Harbor Exchange</td><td>$9.7B</td><td class="is-up">+2.35%</td><td>488</td><td>9.1</td></tr><tr><td>Meridian</td><td>$7.4B</td><td class="is-down">−1.20%</td><td>530</td><td>8.8</td></tr><tr><td>Bluepeak</td><td>$4.9B</td><td class="is-up">+8.72%</td><td>301</td><td>8.4</td></tr><tr><td>Kestrel</td><td>$3.1B</td><td class="is-down">−3.05%</td><td>274</td><td>8.0</td></tr><tr><td>Lumen Swap</td><td>$2.6B</td><td class="is-up">+1.48%</td><td>1,204</td><td>7.7</td></tr></tbody></table></div>
+      </section>
+      <section class="section" aria-labelledby="videos-title">
+        <div class="section-head"><h2 id="videos-title">Watch</h2></div>
+        <div class="more-videos"><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-btc-graph.jpg" alt="Bitcoin in front of a chart" loading="lazy"><span class="more-video__time">4:08</span></span><figcaption>What is holding $67,000 in place</figcaption></figure><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-eth.jpg" alt="Ether coin" loading="lazy"><span class="more-video__time">2:11</span></span><figcaption>The next upgrade in two minutes</figcaption></figure><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-data-center.jpg" alt="Server racks" loading="lazy"><span class="more-video__time">5:32</span></span><figcaption>Inside a mine that now rents to AI firms</figcaption></figure><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-trading-desk.jpg" alt="Trading screen" loading="lazy"><span class="more-video__time">3:47</span></span><figcaption>Reading funding rates without the jargon</figcaption></figure><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-city-night.jpg" alt="City skyline at night" loading="lazy"><span class="more-video__time">2:59</span></span><figcaption>Stablecoin rules: who has to change</figcaption></figure><figure class="more-video"><span class="more-video__frame"><img src="assets/img/market-laptop-btc.jpg" alt="Gold bitcoin on a keyboard" loading="lazy"><span class="more-video__time">3:20</span></span><figcaption>Cold storage mistakes to avoid</figcaption></figure></div>
+      </section>
+      <section class="section" aria-labelledby="more-news-title">
+        <div class="section-head"><h2 id="more-news-title">More stories</h2></div>
+        <div class="more-split"><div><article class="more-row"><img src="assets/img/market-btc-stack.jpg" alt="Stacked coins before a chart" loading="lazy"><div><h3><a href="coin.html">Spot funds post a fifth straight day of inflows</a></h3><p>Model portfolios made up most of the new money, according to three issuers.</p><span class="meta">Funds · 1 hr ago</span></div></article><article class="more-row"><img src="assets/img/market-eth-2.jpg" alt="Ether coin on blue" loading="lazy"><div><h3><a href="coin.html">Rollup fees fall to a three-month low</a></h3><p>Cheaper data space has pushed average transfer costs under two cents.</p><span class="meta">Ethereum · 2 hrs ago</span></div></article><article class="more-row"><img src="assets/img/market-servers.jpg" alt="Server cabinet in blue light" loading="lazy"><div><h3><a href="coin.html">Validator operator discloses an outage</a></h3><p>The company says no funds were at risk and will refund missed rewards.</p><span class="meta">Infrastructure · 3 hrs ago</span></div></article><article class="more-row"><img src="assets/img/market-btc-black.jpg" alt="Coins on a dark surface" loading="lazy"><div><h3><a href="coin.html">Long-dormant wallet moves 2,000 bitcoin</a></h3><p>The coins had not moved since 2014; none have reached an exchange so far.</p><span class="meta">On-chain · 5 hrs ago</span></div></article><article class="more-row"><img src="assets/img/market-skyline-night.jpg" alt="Financial district at night" loading="lazy"><div><h3><a href="coin.html">Two banks apply to hold digital assets for clients</a></h3><p>Approval would let pension funds keep tokens with their existing custodian.</p><span class="meta">Banking · 7 hrs ago</span></div></article><article class="more-row"><img src="assets/img/market-blockchain.jpg" alt="Blockchain spelled in letter tiles" loading="lazy"><div><h3><a href="coin.html">Court rules on who owns assets in a failed lender</a></h3><p>Customers with segregated accounts rank ahead of general creditors.</p><span class="meta">Legal · 9 hrs ago</span></div></article></div><div class="more-aside"><aside class="more-rank"><h3>Most read</h3><ol><li><a href="coin.html">What a token unlock does to price</a></li><li><a href="coin.html">The five charts traders watched this week</a></li><li><a href="coin.html">Is dominance still a useful signal?</a></li><li><a href="coin.html">How exchange reserves are audited</a></li><li><a href="coin.html">Gas fees, explained with real receipts</a></li><li><a href="coin.html">Meme coins: who is left holding them</a></li></ol></aside>
+          <div class="ad-wrap ad-wrap--center">
+            <span class="ad-label">Advertisement</span>
+            <ins class="cox-ad-unit" data-cox-unit="APG0F632490E" style="display:block;width:100%"></ins>
+          </div>
+          <div class="ad-wrap ad-wrap--center">
+            <span class="ad-label">Advertisement</span>
+            <ins class="cox-ad-unit" data-cox-unit="APG089322E19" style="display:block;width:100%"></ins>
+          </div>
+</div></div>
+      </section>
+      <div class="ad-wrap ad-wrap--center ad-wrap--band">
+        <span class="ad-label">Advertisement</span>
+        <ins class="cox-ad-unit" data-cox-unit="APG0FE41C96E" style="display:block;width:100%"></ins>
+      </div>
+      <section class="section" aria-labelledby="learn-title">
+        <div class="section-head"><h2 id="learn-title">Learn</h2></div>
+        <div class="more-cols"><div class="more-col"><img src="assets/img/market-laptop-btc.jpg" alt="Gold bitcoin on a keyboard" loading="lazy"><h3>Getting started</h3><ul><li><a href="coin.html">What is a blockchain?</a></li><li><a href="coin.html">Hot and cold wallets compared</a></li><li><a href="coin.html">Your first purchase without overpaying fees</a></li></ul></div><div class="more-col"><img src="assets/img/market-trading-desk.jpg" alt="Trading screen" loading="lazy"><h3>Reading the market</h3><ul><li><a href="coin.html">Market cap, supply and why both matter</a></li><li><a href="coin.html">Candlesticks in five minutes</a></li><li><a href="coin.html">What funding rates tell you</a></li></ul></div><div class="more-col"><img src="assets/img/market-servers.jpg" alt="Server cabinet in blue light" loading="lazy"><h3>Staying safe</h3><ul><li><a href="coin.html">Spotting a phishing approval</a></li><li><a href="coin.html">Backing up a recovery phrase</a></li><li><a href="coin.html">What to do if an exchange halts withdrawals</a></li></ul></div></div>
+      </section>
+      <section class="section" aria-labelledby="events-title">
+        <div class="section-head"><h2 id="events-title">Upcoming events</h2></div>
+        <div class="table-scroll"><table class="more-table"><thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Type</th><th scope="col">Impact</th></tr></thead><tbody><tr><td>24 Nov</td><td>Central bank meeting minutes</td><td>Macro</td><td>High</td></tr><tr><td>27 Nov</td><td>Monthly options expiry</td><td>Derivatives</td><td>High</td></tr><tr><td>02 Dec</td><td>Ethereum core developer call</td><td>Network</td><td>Medium</td></tr><tr><td>05 Dec</td><td>US jobs report</td><td>Macro</td><td>High</td></tr><tr><td>11 Dec</td><td>Solana ecosystem conference</td><td>Industry</td><td>Low</td></tr><tr><td>15 Dec</td><td>Aptos token unlock</td><td>Supply</td><td>Medium</td></tr></tbody></table></div>
+      </section>
       <section class="newsletter" aria-labelledby="newsletter-title">
-        <ins class="cox-ad-unit" data-cox-unit="APG024958C9B" style="display:block;width:100%"></ins>
         <div>
           <h2 id="newsletter-title">The ChainMarket briefing</h2>
           <p>One email, every weekday: the numbers that moved and the stories behind them.</p>
@@ -362,14 +459,13 @@
         <form action="#" method="post">
           <label class="visually-hidden" for="newsletter-email">Email address</label>
           <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <button class="btn btn--gold" type="submit">Subscribe</button>
+          <button class="btn btn--blue" type="submit">Subscribe</button>
         </form>
       </section>
     </div>
   </main>
 
   <footer class="site-footer">
-    <ins class="cox-ad-unit" data-cox-unit="APG024958C9B" style="display:block;width:100%"></ins>
     <div class="container site-footer__grid">
       <div>
         <h2>ChainMarket</h2>

@@ -16,6 +16,24 @@
     });
   });
 
+  /* Light / dark theme: the <head> script sets the first value. */
+  var themeButton = document.querySelector('[data-theme-toggle]');
+
+  if (themeButton) {
+    var root = document.documentElement;
+    var syncTheme = function () {
+      themeButton.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark'));
+    };
+
+    themeButton.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('cm-theme', next); } catch (e) { /* storage blocked */ }
+      syncTheme();
+    });
+    syncTheme();
+  }
+
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* Mobile navigation ------------------------------------------------------ */
@@ -52,19 +70,6 @@
       if (window.innerWidth >= 800) {
         setOpen(false);
       }
-    });
-  }
-
-  /* Seamless price ticker -------------------------------------------------- */
-  var track = document.querySelector('[data-ticker-track]');
-  if (track && !reduceMotion) {
-    Array.prototype.slice.call(track.children).forEach(function (item) {
-      var clone = item.cloneNode(true);
-      clone.setAttribute('aria-hidden', 'true');
-      clone.querySelectorAll('a').forEach(function (link) {
-        link.setAttribute('tabindex', '-1');
-      });
-      track.appendChild(clone);
     });
   }
 
