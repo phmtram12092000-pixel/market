@@ -399,6 +399,23 @@ header {
   max-width: 970px;
 }
 
+.ad-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 300px));
+  justify-content: center;
+  gap: 16px;
+}
+
+.ad-pair .cox-ad-unit {
+  max-width: 100%;
+}
+
+@media (max-width: 679px) {
+  .ad-pair {
+    grid-template-columns: minmax(0, 300px);
+  }
+}
+
 /* The snippet marks empty units; collapse a wrapper only when none of its units is filled. */
 .ad-wrap { text-align: center; }
 .ad-wrap .cox-ad-unit, .ad-wrap .cox-ad-unit iframe { margin-inline: auto; }
